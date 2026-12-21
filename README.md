@@ -38,6 +38,11 @@ Hemos apostado por un reparto equitativo de la carga de trabajo, con el objetivo
  
 El reparto de tareas y la participación de cada miembro del grupo se detallan en el documento de [autoevaluación](doc/Autoevaluacion.pdf).
 
+## Vídeos ejecución
+Se pueden encontrar diferentes vídeos de las pruebas realizadas y de su ejecución complete en [vídeos](doc/Videos.pdf)
+
+
+
 ----
 *Fecha: 21/12/2026*
 
