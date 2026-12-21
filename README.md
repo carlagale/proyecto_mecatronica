@@ -30,7 +30,7 @@ Los modelos de los componentes estructurales del robot, listos para su impresió
 - [Despiece](doc/despiece.pdf)
 - [Planos](doc/frogot_planos.pdf)
 - [Esquema de cableado y conexiones eléctricas](doc/esquema_cableado.pdf)
-- [Informe de componentes iniciales](doc/componentes_iniciales.pdf): recoge los componentes planteados al comienzo del proyecto, aunque no todos se han utilizado en el diseño final.
+- [Informe de componentes iniciales](doc/componentes_inicial.pdf): recoge los componentes planteados al comienzo del proyecto, aunque no todos se han utilizado en el diseño final.
  
 ## Autoevaluación
  
