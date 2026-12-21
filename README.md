@@ -36,7 +36,7 @@ Los modelos de los componentes estructurales del robot, listos para su impresió
  
 Hemos apostado por un reparto equitativo de la carga de trabajo, con el objetivo de trabajar en grupo tanto como fuera posible. Por ello, aunque cada tarea ha contado con un responsable principal que ha liderado su ejecución técnica, el resto de integrantes han participado activamente en labores de apoyo, revisión o codesarrollo.
  
-El reparto de tareas y la participación de cada miembro del grupo se detallan en el documento de [autoevaluación](doc/Autoevaluación.pdf).
+El reparto de tareas y la participación de cada miembro del grupo se detallan en el documento de [autoevaluación](doc/Autoevaluacion.pdf).
 
 ----
 *Fecha: 21/12/2026*
